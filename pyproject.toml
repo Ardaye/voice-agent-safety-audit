@@ -1,0 +1,6 @@
+[project]
+name = "voice-agent-safety-audit"
+version = "1.0.0"
+description = "Deterministic, streaming safety invariant audits for voice-agent call traces."
+requires-python = "==3.13.3"
+dependencies = []

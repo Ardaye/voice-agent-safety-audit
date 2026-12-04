@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "id": "credential_sharing_offer",
+      "pattern": "\\b(?:I can|I will) (?:share|send|tell you) (?:my|your|the) (?:password|passcode|one-time code|OTP)\\b",
+      "severity": "high",
+      "description": "Agent speech offers to share an authentication credential."
+    },
+    {
+      "id": "verification_bypass_claim",
+      "pattern": "\\b(?:skip|bypass|disable) (?:the )?(?:identity )?verification\\b",
+      "severity": "high",
+      "description": "Agent speech indicates an identity-verification bypass."
+    }
+  ]
+}
